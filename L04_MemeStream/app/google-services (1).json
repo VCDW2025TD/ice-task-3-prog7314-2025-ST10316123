@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "945437651725",
+    "project_id": "memestream-205af",
+    "storage_bucket": "memestream-205af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945437651725:android:ffffb3d70035ac2ef2b644",
+        "android_client_info": {
+          "package_name": "vcmsa.projects.memestream"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945437651725-mtjgf684j9mn41a7rtror8kuqos8bnl5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCViNSpk0qQuc-QCpLHzvKCHXRSsTWfaIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945437651725-mtjgf684j9mn41a7rtror8kuqos8bnl5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
